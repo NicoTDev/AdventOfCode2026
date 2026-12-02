@@ -22,7 +22,6 @@ def jour2Star1(data):
         totalDistance += distance
     return totalDistance
 
-
 def jour2Star2(data):
     meilleureDistance = "rvbgyo"
 
@@ -30,6 +29,5 @@ def jour2Star2(data):
     data = "".join(sorted(data, key=lambda e: meilleureDistance.index(e)))
 
     return jour2Star1(data)
-
 
 print(jour2Star2(data=programme))

@@ -44,6 +44,8 @@ def jour3star2(tableau):
     for y1, x1 in arbres:
         for y2, x2 in arbres:
 
+            print("Test")
+
             #si le vecteur est le même on l'oublie
             deltaX,deltaY=x2-x1,y2-y1
             if deltaX == 0 and deltaY == 0:
